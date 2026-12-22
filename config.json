@@ -1,0 +1,10 @@
+{
+    "watch_folder": "watch",
+    "interval": 5,
+    "ignore": [
+        "*.tmp",
+        ".git",
+        "*.pyc",
+        "__pycache__"
+    ]
+}
